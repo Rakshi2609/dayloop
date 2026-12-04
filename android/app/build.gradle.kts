@@ -65,6 +65,3 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
 
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
